@@ -1,9 +1,10 @@
 # ichava/icon-sets-mdi
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-mdi)](https://packagist.org/packages/ichava/icon-sets-mdi)
 [![Tests](https://github.com/ichava/icon-sets-mdi/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-mdi/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-mdi/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-mdi/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-mdi` is not on Packagist, and installs come from the GitHub tags.
 
 > Material Design Icons for the Ichava Laravel icon ecosystem: 7,447 SVGs in one style, vendored from `@mdi/svg` 7.4.47.
 
